@@ -13,5 +13,12 @@
                     <button class="btn">View Notes</button>
                     <button class="btn">Remove Note</button>
                 </div>
+
+                <% if (message) { %>
+                <div class="success-message">
+                    <%= message %>
+                </div>
+                <% } %>
+                
             </div>
         </section>
