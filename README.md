@@ -46,7 +46,7 @@ notes-app/
 
 Clone the repository
 
-git clone https://github.com/yourusername/notes-app.git
+git clone https://github.com/Siphonzama/notes-app.git
 
 Navigate into project
 
@@ -65,15 +65,17 @@ or
 node index.js
 
 Open in browser
-
 http://localhost:3000
+
 📡 Routes
+
 Method	Route	Description
 GET	/	Home page
 GET	/notes	View all notes
 POST	/notes	Create new note
 POST	/edit/:id	Update note
 POST	/delete/:id	Delete note
+
 🧠 What I Learned
 How to structure an Express application
 How to use EJS partials
