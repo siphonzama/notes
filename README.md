@@ -16,6 +16,8 @@ DOM interaction and UI feedback
 🗑️ Delete notes
 💬 Success message feedback with fade-out
 📦 Clean UI using EJS partials (Header, Navbar, Footer)
+
+
 🛠️ Tech Stack
 Node.js
 Express.js
@@ -23,6 +25,8 @@ EJS
 HTML
 CSS
 JavaScript
+
+
 📁 Project Structure
 notes-app/
 │
@@ -42,6 +46,8 @@ notes-app/
 ├── index.js
 ├── package.json
 └── README.md
+
+
 ⚙️ Installation
 
 Clone the repository
@@ -76,19 +82,26 @@ POST	/notes	Create new note
 POST	/edit/:id	Update note
 POST	/delete/:id	Delete note
 
+
 🧠 What I Learned
+
 How to structure an Express application
 How to use EJS partials
 RESTful routing principles
 Handling form data with Express
 Creating dynamic UI with EJS
 Implementing CRUD functionality
+
+
 🔮 Future Improvements
+
 Add database (MongoDB / SQLite)
 Add search functionality
 Add timestamps for notes
 Add categories/tags
 Add authentication (login system)
+
+
 🎯 Project Purpose
 
 This project was built as part of learning full-stack development and practicing backend concepts with Express and EJS.
