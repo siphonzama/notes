@@ -11,4 +11,11 @@
     </div>
 </section>
 
+        <% if (message) { %>
+            <div class="success-message">
+                <%= message %>
+            </div>
+        <% } %>
+                
+
 <%- include ("partials/footer.ejs") %>

@@ -19,7 +19,7 @@ const notes = [];
 let id = 0;
 
 app.get('/', (req, res ) => {
-    res.render('index.ejs');
+    res.render('index.ejs', { message: "" });
 });
 
 app.post('/notes', (req, res) => {
@@ -33,11 +33,40 @@ app.post('/notes', (req, res) => {
     res.render("index.ejs", {
     message: "Note added successfully"
     });
-
-    
     
     console.log(notes);
 })
+
+
+app.get('/note', (req, res) => {
+    res.render("note.ejs", { notes });
+});
+
+app.post("/delete/:id", (req, res) => {
+
+    const noteId = parseInt(req.params.id);
+    const index = notes.findIndex(note => note.id === noteId);
+    if (index !== -1) {
+        notes.splice(index, 1);
+        id--;
+    }
+    res.redirect("/note");
+    console.log(notes);
+});
+
+app.post("/edit/:id", (req, res) => {
+
+    const id = parseInt(req.params.id);
+    const note = notes.find(note => note.id === id);
+    if (note) {
+    note.title = req.body.title;
+    note.content = req.body.content;
+    }
+    res.redirect("/note");
+    console.log(notes);
+});
+
+
 
 app.listen(PORT, (
     console.log(`Server is running on localhost:${PORT}`)

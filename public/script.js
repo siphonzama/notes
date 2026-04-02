@@ -10,3 +10,8 @@ if (message) {
 
     }, 2000);
 }
+
+function showEdit(id) {
+    const form = document.getElementById(`edit-${id}`);
+    form.style.display = "block";
+}

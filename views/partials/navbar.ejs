@@ -9,16 +9,13 @@
                 </div>
 
                 <div class="nav-items">
-                    <button class="btn">New Note</button>
-                    <button class="btn">View Notes</button>
-                    <button class="btn">Remove Note</button>
+                    <form action="/" method="GET"  style="display:inline;">
+                        <button class="btn" type="submit">Home</button>
+                    </form>
+                    <form action="/note" method="GET" style="display:inline;">
+                        <button class="btn" type="submit">View Notes</button>
+                    </form>
                 </div>
 
-                <% if (message) { %>
-                <div class="success-message">
-                    <%= message %>
-                </div>
-                <% } %>
-                
             </div>
         </section>
